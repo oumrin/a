@@ -1,0 +1,92 @@
+[
+    {
+        "id": 1, 
+        "title": "ClayMask", 
+        "price": 20, 
+        "skin": "oily",
+        "img": "./Skincare/claymask1.png",
+        "rating": 4.4, 
+        "excerpt": "Purifying clay blend that clears pores and reduces shine."
+    },
+    {
+        "id": 2, 
+        "title": "Cream", 
+        "price": 28, 
+        "skin": "dry",
+        "img": "./Skincare/cream1.png",
+        "rating": 4.7, 
+        "excerpt": "Rich moisturizing cream that strengthens the skin barrier."
+    },
+    {
+        "id": 3, 
+        "title": "Cushion", 
+        "price": 24, 
+        "skin": "combination",
+        "img": "./Skincare/cushion1.png",
+        "rating": 4.5, 
+        "excerpt": "Lightweight cushion foundation with smooth, natural coverage."
+    },
+    {
+        "id": 4, 
+        "title": "Eyecolor", 
+        "price": 16, 
+        "skin": "sensitive",
+        "img": "./Skincare/eyecolor1.png",
+        "rating": 4.3, 
+        "excerpt": "Soft, blendable eyeshadow made for everyday looks."
+    },
+    {
+        "id": 5, 
+        "title": "Eyeliner", 
+        "price": 14, 
+        "skin": "normal",
+        "img": "./Skincare/eyeliner1.png",
+        "rating": 4.2, 
+        "excerpt": "Smudge-proof eyeliner for precise, long-lasting definition."
+    },
+    {
+        "id": 6, 
+        "title": "Form", 
+        "price": 19, 
+        "skin": "normal",
+        "img": "./Skincare/foam1.png",
+        "rating": 4.6, 
+        "excerpt": "Refreshing foaming cleanser that lifts dirt without dryness."
+    },
+    {
+        "id": 7, 
+        "title": "Lipstick", 
+        "price": 17, 
+        "skin": "all skin types",
+        "img": "./Skincare/lipstick2.png",
+        "rating": 4.5, 
+        "excerpt": "Creamy lipstick that delivers bold color with hydrating finish."
+    },
+    {
+        "id": 8, 
+        "title": "Mask", 
+        "price": 12, 
+        "skin": "dry",
+        "img": "./Skincare/mask1.png",
+        "rating": 4.4, 
+        "excerpt": "Gentle sheet mask that instantly boosts hydration and softness."
+    },
+    {
+        "id": 9, 
+        "title": "Serum", 
+        "price": 30, 
+        "skin": "dull skin",
+        "img": "./Skincare/serum1.png",
+        "rating": 4.8, 
+        "excerpt": "Brightening serum that improves tone and adds radiance."
+    },
+    {
+        "id": 10, 
+        "title": "Sun Cream", 
+        "price": 22, 
+        "skin": "sensitive",
+        "img": "./Skincare/suncream1.png",
+        "rating": 4.7, 
+        "excerpt": "Lightweight sunscreen offering strong UV protection without white cast."
+    }
+]
